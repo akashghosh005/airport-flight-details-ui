@@ -73,3 +73,17 @@ export default defineConfig([
   },
 ])
 ```
+
+
+## Project setup:
+
+```
+git clone https://github.com/deb-cod/airport-flight-details-ui.git
+npm install
+```
+
+## To run in dev:
+
+```
+npm run dev
+```
